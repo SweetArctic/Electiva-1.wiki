@@ -415,6 +415,7 @@
 
 ### El sistema permitirá configurar diferentes tipos de acceso (peatonal y vehicular) para usuarios y visitantes.
 ### El acceso vehicular se podrá realizar mediante tarjetas RFID, lectores de placas o sistemas de reconocimiento biométrico.
+![](https://github.com/SweetArctic/Electiva-1/blob/main/biometric.png)
 ### El sistema registrará los accesos peatonales y vehiculares de forma independiente.
 
 ## HU31: Autenticación de Dos Factores
