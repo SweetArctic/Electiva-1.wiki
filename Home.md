@@ -34,6 +34,8 @@
 
 ### Una vez realizada la vinculación, el usuario recibirá una notificación con el entrenamiento necesario para el uso adecuado de su credencial.
 
+![](https://github.com/SweetArctic/Electiva-1/blob/main/register-wireframe.png)
+
 ## HU3: Gestión de Puertas
 
 ### Como administrador,
@@ -89,6 +91,8 @@
 ### En caso de que la tarjeta no esté registrada o se encuentre bloqueada, se generará una alerta para notificar la situación.
 
 ### Cada intento de acceso, ya sea exitoso o denegado, será registrado en el sistema, almacenando información importante para su consulta.
+
+![](https://github.com/SweetArctic/Electiva-1/blob/main/rfid.png)
 
 ## HU7: Acceso con Código PIN
 
@@ -462,6 +466,7 @@
 ### El usuario podrá elegir qué credencial utilizar al intentar acceder a una puerta.
 ### El sistema registrará qué credencial se utilizó en cada acceso.
 ### El administrador podrá ver todas las credenciales asignadas a un usuario en el panel de control.
+v![asd](https://github.com/SweetArctic/Electiva-1/blob/main/acces-system.png)
 
 ## HU35: Acceso Diferenciado por Horario
 
