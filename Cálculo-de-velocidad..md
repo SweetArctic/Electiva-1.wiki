@@ -48,7 +48,7 @@
   <tbody>
     <tr>
       <td>Task-1</td>
-      <td></td>
+      <td>Creación de una vista web</td>
       <td>1</td>
     </tr>
     <tr>
