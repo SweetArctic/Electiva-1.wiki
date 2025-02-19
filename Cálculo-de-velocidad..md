@@ -47,99 +47,54 @@
   </thead>
   <tbody>
     <tr>
-      <td>Task-1</td>
-      <td>Creación de una vista web</td>
+      <td>Tarea 1</td>
+      <td>Maquetar las interfaces donde el usuario va a interactuar</td>
       <td>1</td>
     </tr>
     <tr>
-      <td>Task-2</td>
-      <td>Crear controlador</td>
+      <td>Tarea 2</td>
+      <td>Crear funcionalidad de pedir al usuario la activación de dos factores</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>Tarea 3</td>
+      <td>Crear la función de enviar un código de verificación al correo electrónico del usuario</td>
       <td>2</td>
     </tr>
     <tr>
-      <td>Task-3</td>
-      <td>Integrar servicio</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>Task-4</td>
-      <td>Agregar ruta desde el bff</td>
-      <td>0.5</td>
-    </tr>
-    <tr>
-      <td>Task-5</td>
-      <td>Integrar microservicio de payment en el bff</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>Task-6</td>
-      <td>Crear ruta en el microservicio payment</td>
-      <td>0.5</td>
-    </tr>
-    <tr>
-      <td>Task-7</td>
-      <td>Crear controlador en el microservicio payment con la logica de negocio</td>
-      <td>8</td>
-    </tr>
-    <tr>
-      <td>Task-8</td>
-      <td>Crear modelo de datos</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>Task-9</td>
-      <td>Crear capa repositorio</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>Task-10</td>
-      <td>Integración base de datos</td>
+      <td>Tarea 4</td>
+      <td>Crear la función de preguntar al usuario si desea activar este servicio si no lo tiene activo</td>
       <td>1.5</td>
     </tr>
     <tr>
-      <td>Task-11</td>
-      <td>Obtener información de la factura</td>
+      <td>Tarea 5</td>
+      <td>Crear la función de pedirle al usuario que ingrese el código de verificación</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Tarea 6</td>
+      <td>Programar el back para almacenar las claves del usuario</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>Tarea 7</td>
+      <td>Almacenar códigos temporales en la base de datos</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Tarea 8</td>
+      <td>Crear la lógica para verificar el código ingresado por el usuario</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>Tarea 9</td>
+      <td>Diseñar los pop-ups de código erróneo y código correcto</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Tarea 10</td>
+      <td>Crear la funcionalidad de redirigir al dashboard</td>
       <td>1</td>
-    </tr>
-    <tr>
-      <td>Task-12</td>
-      <td>Generar base64 de la factura</td>
-      <td>5</td>
-    </tr>
-    <tr>
-      <td>Task-13</td>
-      <td>Obtener base64 desde el front</td>
-      <td>0.5</td>
-    </tr>
-    <tr>
-      <td>Task-14</td>
-      <td>Ensamblar factura en el componente previsualizador</td>
-      <td>2</td>
-    </tr>
-    <tr>
-      <td>Task-15</td>
-      <td>Boton de descargar</td>
-      <td>0.5</td>
-    </tr>
-    <tr>
-      <td>Task-16</td>
-      <td>Pruebas unitarias front</td>
-      <td>2</td>
-    </tr>
-    <tr>
-      <td>Task-17</td>
-      <td>Pruebas unitarias bff</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>Task-18</td>
-      <td>Pruebas unitarias microservicio payment</td>
-      <td>2</td>
-    </tr>
-    <tr>
-      <td>Task-19</td>
-      <td>Pruebas e2e</td>
-      <td>2</td>
     </tr>
   </tbody>
 </table>
