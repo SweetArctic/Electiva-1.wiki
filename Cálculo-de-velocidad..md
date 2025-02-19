@@ -15,6 +15,7 @@
             </th>
             <td>
                 Como usuario del sistema, quiero tener la opción de habilitar la autenticación de dos factores, para mayor seguridad al acceder al sistema.
+
             </td>
             <tr>
                 <th>
@@ -28,3 +29,4 @@
             </tr>
         </tr>
     </table>
+
