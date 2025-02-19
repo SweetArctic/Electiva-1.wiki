@@ -1,22 +1,7 @@
 <table>
-  <tr>
-    <th>Nombre</th>
-    <th>Edad</th>
-    <th>País</th>
-  </tr>
-  <tr>
-    <td>Juan</td>
-    <td>25</td>
-    <td>España</td>
-  </tr>
-  <tr>
-    <td>María</td>
-    <td>30</td>
-    <td>México</td>
-  </tr>
-  <tr>
-    <td>Pedro</td>
-    <td>28</td>
-    <td>Argentina</td>
-  </tr>
+    <tr>
+        <th>
+            Hola
+        </th>
+    </tr>
 </table>
