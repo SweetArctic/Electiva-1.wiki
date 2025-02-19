@@ -1,4 +1,4 @@
-# Historia de usuario pivote:
+# Sheet 1: EstimaciónHUBase:
 ## HU31: Autenticación de Dos Factores:
 <table border="1">
         <tr>
