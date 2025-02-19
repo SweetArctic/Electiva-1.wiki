@@ -23,12 +23,14 @@
             <td>
                 ------------
             </td>
+        <tr>
             <th>
                 Sumatoria de horas
             </th>
             <td>
                 -------------
             </td>
+        </tr>
         </tr>
     </tr>
 </table>
