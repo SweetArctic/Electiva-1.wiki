@@ -16,17 +16,19 @@
                 <li>El sistema ofrecerá diferentes opciones para el segundo factor de autenticación.</li>
             </ul>
         </td>
-        <th>
-            Puntos de Historia de Usuario asignados a la historia
-        </th>
-        <td>
-            ------------
-        </td>
-        <th>
-            Sumatoria de horas
-        </th>
-        <td>
-            -------------
-        </td>
+        <tr>
+            <th>
+                Puntos de Historia de Usuario asignados a la historia
+            </th>
+            <td>
+                ------------
+            </td>
+            <th>
+                Sumatoria de horas
+            </th>
+            <td>
+                -------------
+            </td>
+        </tr>
     </tr>
 </table>
