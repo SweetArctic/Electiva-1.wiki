@@ -1,6 +1,3 @@
-<h1>Sheet 1: EstimaciónHUBase:</h1>
-<h2>HU31: Autenticación de Dos Factores:</h2>
-
 <table border="1">
     <tr>
         <th>ID</th>
@@ -18,6 +15,18 @@
                 <li>Al iniciar sesión, se requerirá un segundo factor de autenticación (código enviado por SMS, aplicación de autenticación, etc.).</li>
                 <li>El sistema ofrecerá diferentes opciones para el segundo factor de autenticación.</li>
             </ul>
+        </td>
+        <th>
+            Puntos de Historia de Usuario asignados a la historia
+        </th>
+        <td>
+            ------------
+        </td>
+        <th>
+            Sumatoria de horas
+        </th>
+        <td>
+            -------------
         </td>
     </tr>
 </table>
