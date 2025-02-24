@@ -21,14 +21,14 @@
                 Puntos de Historia de Usuario asignados a la historia
             </th>
             <td>
-                ------------
+                8
             </td>
         <tr>
             <th>
                 Sumatoria de horas
             </th>
             <td>
-                -------------
+                20.5
             </td>
         </tr>
         </tr>
