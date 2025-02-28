@@ -10,6 +10,10 @@
 ## Criterios de aceptación:
 * El administrador puede asignar roles a los usuarios dentro del sistema.
 * Los roles definidos son administrador, personal de seguridad, invitado.
+![Image](https://github.com/user-attachments/assets/37663611-7fd0-432e-94a5-3720ca537c06)
+
+
+![Image](https://github.com/user-attachments/assets/0680ce7e-db9d-4021-a1b7-fbf4f874714a)
 
 # HU3: Registro de Invitados (Para Administrador y Personal de Seguridad)
 ### Como administrador o personal de seguridad, quiero registrar a un invitado en el sistema, para que pueda acceder al edificio por un tiempo determinado.
