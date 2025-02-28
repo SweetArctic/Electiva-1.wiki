@@ -3,6 +3,7 @@
 ## Criterios de aceptación:
 * El administrador y el personal de seguridad pueden iniciar sesión con sus credenciales en el sistema.
 * El invitado no puede iniciar sesión, solo el administrador o personal de seguridad.
+![Inicio de sesión](https://github.com/SweetArctic/Mockups/blob/main/IMG-20250228-WA0004.jpg)
 
 # HU2: Asignación de Roles (Para Administrador)
 ### Como administrador, quiero asignar roles a los usuarios (administrador, personal de seguridad, invitado), para gestionar los permisos de acceso de manera eficiente.
